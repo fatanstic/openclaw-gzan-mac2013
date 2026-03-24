@@ -1,0 +1,6 @@
+{
+  "server_url": "https://your-domain.atlassian.net/wiki",
+  "username": "your-email@company.com",
+  "api_token": "YOUR_JIRA_API_TOKEN_HERE",
+  "space_key": "YOUR_SPACE_KEY"
+}

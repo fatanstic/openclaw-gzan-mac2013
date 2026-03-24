@@ -1,0 +1,41 @@
+# Sensitive configuration files
+**/zephyr_config.json
+**/jira_config.json  
+**/confluence_config.json
+**/*_config.json
+
+# API tokens and credentials
+*.token
+*.key
+.env
+.env.*
+
+# OS files
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+.tmp
+
+# OpenClaw internal
+.openclaw/session*
+.openclaw/cache/zephyr-mcp/
